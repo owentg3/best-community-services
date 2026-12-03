@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#eaf7ef"/>
+  <circle cx="660" cy="90" r="120" fill="#32be6c" opacity="0.16"/>
+  <circle cx="120" cy="430" r="100" fill="#367ee2" opacity="0.12"/>
+  <g fill="none" stroke="#1f1f1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M235 215 L400 120 L565 215"/>
+    <rect x="255" y="215" width="290" height="150" rx="8"/>
+    <rect x="370" y="285" width="60" height="80" rx="4"/>
+    <circle cx="418" cy="325" r="4" fill="#1f1f1f" stroke="none"/>
+    <rect x="285" y="245" width="55" height="45" rx="4"/>
+    <rect x="460" y="245" width="55" height="45" rx="4"/>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#1f1f1f">Event Spaces</text>
+  <text x="400" y="475" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#787878">Placeholder image</text>
+</svg>
